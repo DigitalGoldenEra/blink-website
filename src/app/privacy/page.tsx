@@ -86,7 +86,7 @@ export default function PrivacyPolicy() {
           </span>
           <br />
           <span className="text-xs text-neutral-500 mt-1 inline-block">
-            Effective Date: 27th September, 2026 &bull; Last Updated: 14th September, 2026
+            Effective Date: 18th December, 2026 &bull; Last Updated: 18th December, 2026
           </span>
         </>
       }
@@ -340,16 +340,23 @@ export default function PrivacyPolicy() {
                   { purpose: "Providing customer support and responding to enquiries", basis: "Performance of a contract; legitimate interests" },
                   { purpose: "Platform analytics and product development", basis: "Legitimate interests; consent (cookies)" },
                   { purpose: "Sending service communications", basis: "Performance of a contract; legal obligation" },
-                  { purpose: "Sending marketing communications", basis: "Consent (opt-in)" },
+                  {
+                    purpose: "Sending marketing communications",
+                    basis:
+                      "Legitimate interest (telling existing customers about our own products). You can object at any time via the unsubscribe link in every marketing email.",
+                  },
                   { purpose: "Regulatory audits and requests from authorities", basis: "Legal obligation" },
                   { purpose: "Establishing, exercising, or defending legal claims", basis: "Legitimate interests; legal obligation" },
                 ].map((item, idx) => (
-                  <div key={idx} className="p-3 rounded-xl bg-neutral-50 border border-neutral-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-                    <span className="font-semibold text-black">{item.purpose}</span>
-                    <span className="text-[11px] text-neutral-600 bg-neutral-200/70 px-2 py-0.5 rounded-md w-fit">{item.basis}</span>
+                  <div key={idx} className="p-3 rounded-xl bg-neutral-50 border border-neutral-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-4">
+                    <span className="font-semibold text-black sm:shrink-0">{item.purpose}</span>
+                    <span className="text-[11px] text-neutral-600 bg-neutral-200/70 px-2.5 py-1 rounded-md w-fit">{item.basis}</span>
                   </div>
                 ))}
               </div>
+              <p className="text-xs sm:text-sm leading-relaxed text-black/80">
+                <strong className="text-black">Marketing emails.</strong> If you have a Blink account with a verified email address, we may email you about new features, offers, exchange rates, and reminders to finish setting up your account. We never sell or rent your email address and do not send marketing on behalf of other companies. Every marketing email contains an unsubscribe link; unsubscribing takes effect immediately and does not affect account, transaction, or security emails. If an email to you bounces or you mark one of our emails as spam, we stop sending you marketing emails.
+              </p>
             </div>
 
             {/* A6 */}
@@ -364,7 +371,7 @@ export default function PrivacyPolicy() {
             <div id="a7" className="scroll-mt-28 space-y-2.5">
               <h3 className="text-lg sm:text-xl font-semibold text-black">A7. How We Share Your Personal Data</h3>
               <p className="text-xs sm:text-sm leading-relaxed text-black/80">
-                We may disclose personal data to regulators (NDPC, SEC, CBN), banking/settlement partners, counterparty VASPs for Travel Rule compliance, identity verification providers, cloud infrastructure vendors, professional advisers, and successor entities. <strong className="text-black">We do not sell your personal data.</strong>
+                We may disclose personal data to regulators (NDPC, SEC, CBN), banking/settlement partners, counterparty VASPs for Travel Rule compliance, identity verification providers, cloud infrastructure vendors, email delivery providers (for example, Amazon Web Services) that send our emails on our behalf, professional advisers, and successor entities. <strong className="text-black">We do not sell your personal data.</strong>
               </p>
             </div>
 
@@ -386,7 +393,7 @@ export default function PrivacyPolicy() {
                   { title: "Right to Erasure", desc: "('Right to be forgotten'), subject to legal retention." },
                   { title: "Right to Restriction", desc: "Restriction of processing in specific legal cases." },
                   { title: "Right to Portability", desc: "Structured, machine-readable data transfer." },
-                  { title: "Right to Object / Withdraw", desc: "Object to direct marketing or withdraw consent." },
+                  { title: "Right to Object / Withdraw", desc: 'Object to direct marketing or withdraw consent. You can object to direct marketing at any time, free of charge, by clicking "Unsubscribe" in any marketing email or by contacting us.' },
                 ].map((r, idx) => (
                   <div key={idx} className="p-3 rounded-xl bg-neutral-50 border border-neutral-200">
                     <span className="font-semibold text-black block mb-0.5">{r.title}</span>

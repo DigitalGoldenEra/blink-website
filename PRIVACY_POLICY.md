@@ -1,8 +1,8 @@
 # BLINK LABS PRIVACY POLICY
 ### Including Privacy Notice and Cookie Policy
 
-**Effective Date:** 27th September, 2026  
-**Last Updated:** 14th September, 2026  
+**Effective Date:** 18th December, 2026  
+**Last Updated:** 18th December, 2026  
 
 ---
 
@@ -62,9 +62,11 @@ We process your personal data for the following purposes, on the following lawfu
 - **Providing customer support and responding to enquiries:** Performance of a contract; legitimate interests.
 - **Improving the Platform, including analytics and product development:** Legitimate interests; consent (for non-essential cookies — see Part C).
 - **Sending service communications:** Performance of a contract; legal obligation.
-- **Sending marketing communications:** Consent (opt-in), withdrawable at any time.
+- **Sending marketing communications:** Legitimate interest (telling existing customers about our own products). You can object at any time via the unsubscribe link in every marketing email.
 - **Complying with regulatory reporting, audits, and requests from competent authorities:** Legal obligation.
 - **Establishing, exercising, or defending legal claims:** Legitimate interests; legal obligation.
+
+**Marketing emails.** If you have a Blink account with a verified email address, we may email you about new features, offers, exchange rates, and reminders to finish setting up your account. We never sell or rent your email address and do not send marketing on behalf of other companies. Every marketing email contains an unsubscribe link; unsubscribing takes effect immediately and does not affect account, transaction, or security emails. If an email to you bounces or you mark one of our emails as spam, we stop sending you marketing emails.
 
 Where we rely on legitimate interests, we have assessed that our interests are not overridden by your rights and interests, and we can provide further information about this assessment on request.
 
@@ -78,6 +80,7 @@ We may disclose personal data to the following categories of recipients, subject
 - Counterparty virtual asset service providers, for the purpose of Travel Rule originator/beneficiary information exchange where applicable;
 - Identity verification, sanctions-screening, and (where used) blockchain-analytics service providers engaged to support our compliance obligations;
 - IT infrastructure, cloud hosting, and customer support service providers acting as our data processors under written data processing agreements;
+- Email delivery providers (for example, Amazon Web Services) that send our emails on our behalf;
 - Professional advisers, including legal, tax, audit, and insurance advisers;
 - A successor entity in connection with a merger, acquisition, restructuring, or sale of assets, subject to equivalent confidentiality and data protection commitments.
 
@@ -97,7 +100,7 @@ Subject to applicable exceptions under the NDPA, the GAID, and (for EU/EEA Users
 - Right to erasure ("right to be forgotten"), subject to our legal and regulatory retention obligations (see Section A10);
 - Right to restriction of processing in certain circumstances;
 - Right to data portability, in respect of personal data you have provided to us and which is processed by automated means on the basis of consent or contract;
-- Right to object to processing based on legitimate interests or for direct marketing purposes;
+- Right to object to processing based on legitimate interests or for direct marketing purposes. You can object to direct marketing at any time, free of charge, by clicking "Unsubscribe" in any marketing email or by contacting us;
 - Right to withdraw consent at any time, without affecting the lawfulness of processing before withdrawal;
 - Right not to be subject to a decision based solely on automated processing that produces legal or similarly significant effects, save as permitted by law;
 - Right to lodge a complaint with the Nigeria Data Protection Commission (NDPC) or, for EU/EEA Users, with the supervisory authority of your habitual residence, place of work, or the place of the alleged infringement.
