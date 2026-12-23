@@ -4,8 +4,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/dunes",
-        destination: "/stats",
+        source: "/stats",
+        destination: "/dunes",
         permanent: true,
       },
     ];
