@@ -160,7 +160,7 @@ const appJsonLd = {
     logo: `${BASE_URL}/blink-logo.png`,
     contactPoint: {
       "@type": "ContactPoint",
-      email: "admin@useblinkapp.com",
+      email: "infodesk@useblinkapp.com",
       contactType: "customer support",
     },
     sameAs: [

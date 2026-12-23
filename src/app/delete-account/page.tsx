@@ -94,10 +94,10 @@ export default function DeleteAccount() {
                   <p className="mb-4 leading-relaxed text-black/70">
                     Send an email to{" "}
                     <a
-                      href="mailto:admin@useblinkapp.com"
+                      href="mailto:infodesk@useblinkapp.com"
                       className="text-black underline underline-offset-2 hover:opacity-65"
                     >
-                      admin@useblinkapp.com
+                      infodesk@useblinkapp.com
                     </a>{" "}
                     with the subject line &ldquo;Account Deletion Request&rdquo;
                     and include:
@@ -198,7 +198,7 @@ export default function DeleteAccount() {
         <p>
           If you have questions about account deletion or data retention, please
           contact us at{" "}
-          <a href="mailto:admin@useblinkapp.com">admin@useblinkapp.com</a>
+          <a href="mailto:infodesk@useblinkapp.com">infodesk@useblinkapp.com</a>
         </p>
       </div>
 
@@ -211,7 +211,7 @@ export default function DeleteAccount() {
           Send your deletion request to our support team.
         </p>
         <a
-          href="mailto:admin@useblinkapp.com?subject=Account%20Deletion%20Request"
+          href="mailto:infodesk@useblinkapp.com?subject=Account%20Deletion%20Request"
           className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 font-medium text-black transition hover:bg-neutral-200"
         >
           Email Support
