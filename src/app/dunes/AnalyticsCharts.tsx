@@ -137,7 +137,7 @@ export default function AnalyticsCharts() {
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           <div className={`${cardClass} lg:col-span-2`}>
             <div className="mb-4 text-sm font-medium text-black/55">
-              Transaction volume
+              Transaction volume (USDC)
             </div>
             <div className="h-72">
               {loading || !data ? (
@@ -162,7 +162,7 @@ export default function AnalyticsCharts() {
                     <YAxis tick={{ fontSize: 11, fill: "#737373" }} axisLine={false} tickLine={false} width={50} />
                     <Tooltip
                       labelFormatter={(d) => formatDateLabel(String(d), period)}
-                      formatter={(value) => [Number(value).toLocaleString(), "Volume"]}
+                      formatter={(value) => [Number(value).toLocaleString(), "Volume (USDC)"]}
                       contentStyle={{ borderRadius: 12, border: "1px solid #e5e5e5" }}
                     />
                     <Area type="monotone" dataKey="amount" stroke="#000000" strokeWidth={2} fill="url(#volumeFill)" />
