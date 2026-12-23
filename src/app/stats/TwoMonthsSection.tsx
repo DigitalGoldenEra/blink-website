@@ -59,7 +59,7 @@ export default function TwoMonthsSection() {
 
       <div className={cardClass}>
         <div className="mb-4 text-sm font-medium text-black/55">
-          Transaction volume — last 60 days
+          Transaction volume (USDC) — last 60 days
         </div>
         <div className="h-64">
           {loading || !data ? (
@@ -85,7 +85,7 @@ export default function TwoMonthsSection() {
                 <YAxis tick={{ fontSize: 11, fill: "#737373" }} axisLine={false} tickLine={false} width={50} />
                 <Tooltip
                   labelFormatter={(d) => String(d)}
-                  formatter={(value) => [Number(value).toLocaleString(), "Volume"]}
+                  formatter={(value) => [Number(value).toLocaleString(), "Volume (USDC)"]}
                   contentStyle={{ borderRadius: 12, border: "1px solid #e5e5e5" }}
                 />
                 <Area type="monotone" dataKey="amount" stroke="#000000" strokeWidth={2} fill="url(#twoMonthFill)" />
@@ -109,7 +109,7 @@ export default function TwoMonthsSection() {
                 <tr>
                   <th className="px-4 py-2.5">Date</th>
                   <th className="px-4 py-2.5 text-right">Transactions</th>
-                  <th className="px-4 py-2.5 text-right">Volume</th>
+                  <th className="px-4 py-2.5 text-right">Volume (USDC)</th>
                 </tr>
               </thead>
               <tbody>
