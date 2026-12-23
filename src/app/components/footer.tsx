@@ -11,7 +11,7 @@ const footerLinks: { label: string; href: string; external?: boolean }[] = [
   //   external: true,
   // },
   { label: "Docs", href: "/doc" },
-  { label: "Dunes", href: "/dunes" },
+  { label: "Stats", href: "/stats" },
   { label: "Terms of Service", href: "/terms" },
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Cookie Policy", href: "/cookie-policy" },
