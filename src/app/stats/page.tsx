@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import Navbar from '../components/navbar';
 import Footer from '../components/footer';
+import AnalyticsCharts from './AnalyticsCharts';
+import TwoMonthsSection from './TwoMonthsSection';
 
 export const metadata: Metadata = {
-  title: 'Dune Stats',
-  description: 'Blink statistics on Dune Analytics',
+  title: 'Blink Stats',
+  description: 'Live Blink platform statistics',
 };
 
 type StatsResponse = {
@@ -12,6 +14,7 @@ type StatsResponse = {
   exchangeRate: number;
   usdEquivalent: number;
   totalUsers: number;
+  totalUsdtConverted: number;
   stats: Record<string, number>;
 };
 
@@ -52,8 +55,8 @@ export default async function DunesPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-neutral-600 md:text-lg">
             Transparent, real-time insights into Blink&apos;s network activity and
-            adoption. Track settlement volumes and transaction flow powered by Dune
-            Analytics.
+            adoption. Track settlement volumes and transaction flow directly from
+            Blink&apos;s own platform data.
           </p>
         </div>
 
@@ -61,18 +64,6 @@ export default async function DunesPage() {
         {statsData && (
           <div className="mb-12 w-full">
             <div className="mb-6 grid grid-cols-1 gap-4 md:grid-cols-3">
-              <div className={cardClass}>
-                <div className="mb-2 text-sm font-medium text-black/55">
-                  Total Transaction Volume
-                </div>
-                <div className="text-3xl font-semibold text-black">
-                  ₦
-                  {statsData.ngnVolume.toLocaleString('en-US', {
-                    minimumFractionDigits: 2,
-                    maximumFractionDigits: 2,
-                  })}
-                </div>
-              </div>
               <div className={cardClass}>
                 <div className="mb-2 text-sm font-medium text-black/55">
                   Total Volume (USD)
@@ -91,6 +82,18 @@ export default async function DunesPage() {
                 </div>
                 <div className="text-3xl font-semibold text-black">
                   {statsData.totalUsers.toLocaleString()}
+                </div>
+              </div>
+              <div className={cardClass}>
+                <div className="mb-2 text-sm font-medium text-black/55">
+                  Total USDT Converted
+                </div>
+                <div className="text-3xl font-semibold text-black">
+                  {(statsData.totalUsdtConverted ?? 0).toLocaleString('en-US', {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2,
+                  })}{' '}
+                  <span className="text-lg font-medium text-black/50">USDT</span>
                 </div>
               </div>
             </div>
@@ -115,24 +118,9 @@ export default async function DunesPage() {
           </div>
         )}
 
-        {/* Dune embeds */}
-        {[
-          'https://dune.com/embeds/7764385/11730137',
-          'https://dune.com/embeds/7764315/11730069',
-          'https://dune.com/embeds/7764315/11730059',
-        ].map((src) => (
-          <div
-            key={src}
-            className="mb-8 h-[75vh] w-full overflow-hidden rounded-3xl bg-white border border-neutral-200 shadow-sm"
-          >
-            <iframe
-              src={src}
-              className="h-full w-full border-none"
-              title="Dune Analytics Stats"
-              allowFullScreen
-            />
-          </div>
-        ))}
+        <TwoMonthsSection />
+
+        <AnalyticsCharts />
       </main>
 
       <Footer />
