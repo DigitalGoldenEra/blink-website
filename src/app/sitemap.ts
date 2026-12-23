@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${BASE_URL}/stats`,
+      url: `${BASE_URL}/dunes`,
       lastModified: new Date(),
       changeFrequency: "daily",
       priority: 0.7,
